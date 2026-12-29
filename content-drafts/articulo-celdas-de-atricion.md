@@ -1,6 +1,12 @@
 # Celdas de Atrición en Procesamiento de Minerales: Qué Son y Cómo Manejar los Finos que Generan
 
-**Status:** Borrador para revisión técnica (SME) — NO publica servicios nuevos; es artículo educativo para `tendencias-industria`
+**Status:** ❌ DESCARTADO (2026-12-28) — no publicar. Ya no requiere revisión técnica.
+
+**Motivo:**
+- Tecionic no opera ni vende celdas de atrición, y quien busca el término probablemente busca el equipo, no un servicio de filtración.
+- La demanda probablemente no es humana. Entre junio y mediados de noviembre de 2026, 9 de los 11 días con ráfagas de impresiones en posiciones bajas cayeron en sábados separados por múltiplos exactos de 14 días, patrón típico de un rastreador automático de posiciones. La consulta incluye una barra literal ("/") y nunca ha generado un clic. Es una inferencia: el export de Search Console no vincula consultas con días.
+
+**Status anterior:** Borrador para revisión técnica (SME) — NO publica servicios nuevos; es artículo educativo para `tendencias-industria`
 **Target slug:** `celdas-de-atricion-manejo-de-finos`
 **Categoría:** Tecnología / Operaciones
 **Evidencia GSC (abr–jul 2026):** consulta `atricionadores / celdas de atrición` — 9 impresiones, posición 69, **sin ninguna página que la cubra** (el sitio no menciona "atrición" ni una vez). Es la consulta no-marca con más demanda del trimestre.

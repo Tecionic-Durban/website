@@ -46,7 +46,7 @@ Registro: objeciones pre-contrato de superintendentes/metalurgistas — NO defin
 
 ### 4. Enlaces internos (aprobado por stakeholders)
 Desde `industries/copper`, `industries/zinc`, `industries/potassium` y el caso `solidos-finos-yoduro` → esta página. **Anchor: "filtración de sólidos finos"** (corregido; no "recuperación de finos").
-El artículo de celdas de atrición se suma al set cuando se publique (su ángulo — agua de lavado con finos que se remueven y agua que se recupera — calza con el servicio real sin corrección).
+~~El artículo de celdas de atrición se suma al set cuando se publique (su ángulo — agua de lavado con finos que se remueven y agua que se recupera — calza con el servicio real sin corrección).~~ **Descartado (2026-12-28):** el artículo de celdas de atrición no se publicará; ver motivo en `articulo-celdas-de-atricion.md`.
 
 ### 5. Traducciones
 es-mx / en / pt-br tras aprobar el español.
