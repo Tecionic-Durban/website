@@ -41,7 +41,16 @@ export default function ArticleContent({ slug }) {
     return null
   }
 
-  const color = articleColors[slug] || 'from-gray-500 to-gray-600'
+  // title, category, date and readTime live in the listing data (trends[]);
+  // most articles[slug] entries don't repeat them. Same precedence as
+  // generateMetadata in page.js, so the H1 and <title> always match.
+  const listing = Object.values(t.raw('trends')).find((item) => item?.slug === slug)
+  const title = listing?.title || article.title
+  const category = listing?.category || article.category
+  const date = listing?.date || article.date
+  const readTime = listing?.readTime || article.readTime
+
+  const color =articleColors[slug] || 'from-gray-500 to-gray-600'
 
   const getImpactColor = (impact) => {
     const impactLower = impact?.toLowerCase() || ''
@@ -74,20 +83,20 @@ export default function ArticleContent({ slug }) {
 
           <div className="flex items-center gap-3 mb-4">
             <span className="bg-white/20 text-white px-3 py-1 rounded-full text-sm font-semibold">
-              {article.category}
+              {category}
             </span>
             <span className={`px-3 py-1 rounded-full text-sm font-semibold ${getImpactColor(article.impact)}`}>
               {tc('impact')} {article.impact}
             </span>
           </div>
 
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">{article.title}</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">{title}</h1>
           <p className="text-xl text-white/90 mb-8">{article.subtitle}</p>
 
           <div className="flex flex-wrap items-center gap-4 text-white/80">
-            <span>{article.date}</span>
+            <span>{date}</span>
             <span>•</span>
-            <span>{article.readTime} {tc('readingTime')}</span>
+            <span>{readTime} {tc('readingTime')}</span>
             <span>•</span>
             <span>{article.author}</span>
           </div>

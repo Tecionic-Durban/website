@@ -4588,7 +4588,7 @@
         "title": "Solvent Losses in SX: A Million-Dollar Problem with a Solution",
         "excerpt": "With over 60% of new projects opting for SX-EW, organic losses represent hidden costs of $300-900K USD annually. New treatment technologies recover up to 98% of degraded solvent.",
         "date": "December 2025",
-        "readTime": "10 min",
+        "readTime": "3 min",
         "sortDate": "2025-12-01"
       },
       {
@@ -4597,7 +4597,7 @@
         "title": "Lithium in the Triangle: The Water Challenge and Filtration Opportunity",
         "excerpt": "Argentina could become the world's largest lithium producer, but the industry must solve a critical problem: consumption of 21 million liters of water daily threatens the viability of new projects.",
         "date": "December 2025",
-        "readTime": "12 min",
+        "readTime": "3 min",
         "sortDate": "2025-12-01"
       },
       {
@@ -4606,7 +4606,7 @@
         "title": "Mining Policy 2050: Chile Limits Continental Water Use to 10%",
         "excerpt": "New Chilean regulation requires mining not to exceed 10% of continental water use by 2025 and 5% by 2040. Operations must achieve 85-90% water recirculation.",
         "date": "November 2025",
-        "readTime": "8 min",
+        "readTime": "1 min",
         "sortDate": "2025-11-01"
       },
       {
@@ -4615,7 +4615,7 @@
         "title": "Copper Boom: Chile and Peru Project Record Production",
         "excerpt": "Chile projects 5.8Mt of copper for 2025 (+5.8%), with Escondida up 22% and Codelco targeting 1.4Mt. Filtration capacity will be the bottleneck during maintenance.",
         "date": "November 2025",
-        "readTime": "9 min",
+        "readTime": "1 min",
         "sortDate": "2025-11-01"
       },
       {
@@ -4624,14 +4624,14 @@
         "title": "Mobile Dewatering Systems: Smarter Sludge Management Without the CAPEX",
         "excerpt": "How mobile dewatering replaces fixed CAPEX projects across SX, refining, electrowinning, and decanter pool operations — with 48-hour deployment, zero headcount impact, and rigorous in-house process monitoring.",
         "date": "April 2026",
-        "readTime": "6 min",
+        "readTime": "4 min",
         "sortDate": "2026-04-30"
       }
     ],
     "articles": {
       "perdidas-solvente-sx": {
         "subtitle": "Solvent extraction (SX) is the heart of copper hydrometallurgy. But every liter of organic lost is money escaping from your operation.",
-        "author": "TSF Technical Team",
+        "author": "Tecionic Technical Team",
         "tags": [
           "SX-EW",
           "Organic Recovery",
@@ -4792,7 +4792,7 @@
       },
       "litio-triangulo-agua": {
         "subtitle": "Argentina could become the world's largest lithium producer in the next decade. But to achieve this, the industry must solve a critical problem: water.",
-        "author": "TSF Technical Team",
+        "author": "Tecionic Technical Team",
         "tags": [
           "Lithium",
           "Water Management",
@@ -4961,7 +4961,7 @@
       },
       "politica-minera-2050": {
         "subtitle": "New Chilean regulation requires mining not to exceed 10% of continental water use by 2025 and 5% by 2040. Operations must achieve 85-90% water recirculation.",
-        "author": "TSF Technical Team",
+        "author": "Tecionic Technical Team",
         "tags": [
           "Regulation",
           "Water",
@@ -5044,7 +5044,7 @@
       },
       "boom-cobre-chile-peru": {
         "subtitle": "Chile projects 5.8Mt of copper for 2025 (+5.8%), with Escondida up 22% and Codelco targeting 1.4Mt. Filtration capacity will be the bottleneck during maintenance.",
-        "author": "TSF Technical Team",
+        "author": "Tecionic Technical Team",
         "tags": [
           "Copper",
           "Chile",
@@ -5134,8 +5134,8 @@
         "subtitle": "How mobile dewatering is replacing fixed CAPEX projects across SX, refining, electrowinning, and decanter pool operations — with 48-hour deployment, zero headcount impact, and rigorous in-house process monitoring.",
         "category": "Innovation",
         "date": "April 2026",
-        "readTime": "6 min",
-        "author": "TSF Technical Team",
+        "readTime": "4 min",
+        "author": "Tecionic Technical Team",
         "tags": [
           "Mobile dewatering",
           "OPEX vs CAPEX",
