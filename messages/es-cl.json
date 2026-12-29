@@ -4321,7 +4321,7 @@
         }
       ],
       "experienceTitle": "Más de 18 Años de Experiencia en SX",
-      "experienceDescription": "El caso de DGM es parte de una trayectoria de más de 123 años de TSF proporcionando servicios especializados de mantenimiento de fase orgánica a las principales operaciones mineras de Chile y Latinoamérica.",
+      "experienceDescription": "El caso de DGM es parte de una trayectoria de más de 23 años de TSF proporcionando servicios especializados de mantenimiento de fase orgánica a las principales operaciones mineras de Chile y Latinoamérica.",
       "experienceFeatures": [
         "Equipos móviles de alta tecnología",
         "Personal altamente capacitado",
@@ -4588,7 +4588,7 @@
         "title": "Pérdidas de Solvente en SX: Un Problema de Millones que Tiene Solución",
         "excerpt": "Con más del 60% de nuevos proyectos optando por SX-EW, las pérdidas de orgánico representan costos ocultos de $300-900K USD anuales. Nuevas tecnologías de tratamiento recuperan hasta 98% del solvente degradado.",
         "date": "Diciembre 2025",
-        "readTime": "10 min",
+        "readTime": "3 min",
         "sortDate": "2025-12-01"
       },
       {
@@ -4597,7 +4597,7 @@
         "title": "Litio en el Triángulo: El Desafío del Agua y la Oportunidad de la Filtración",
         "excerpt": "Argentina podría convertirse en el mayor productor mundial de litio, pero la industria debe resolver un problema crítico: el consumo de 21 millones de litros de agua diarios amenaza la viabilidad de nuevos proyectos.",
         "date": "Diciembre 2025",
-        "readTime": "12 min",
+        "readTime": "4 min",
         "sortDate": "2025-12-01"
       },
       {
@@ -4606,7 +4606,7 @@
         "title": "Política Minera 2050: Chile Limita Uso de Agua Continental al 10%",
         "excerpt": "La nueva regulación chilena exige que la minería no supere el 10% de uso de agua continental para 2025 y 5% para 2040. Las operaciones deben alcanzar 85-90% de recirculación de agua.",
         "date": "Noviembre 2025",
-        "readTime": "8 min",
+        "readTime": "2 min",
         "sortDate": "2025-11-01"
       },
       {
@@ -4615,7 +4615,7 @@
         "title": "Boom del Cobre: Chile y Perú Proyectan Récords de Producción",
         "excerpt": "Chile proyecta 5.8Mt de cobre para 2025 (+5.8%), con Escondida subiendo 22% y Codelco apuntando a 1.4Mt. La capacidad de filtración será el cuello de botella durante mantenciones.",
         "date": "Noviembre 2025",
-        "readTime": "9 min",
+        "readTime": "2 min",
         "sortDate": "2025-11-01"
       },
       {
@@ -4624,14 +4624,14 @@
         "title": "Sistemas Móviles de Deshidratación: Gestión Inteligente de Borra Sin CAPEX",
         "excerpt": "La deshidratación móvil reemplaza los proyectos CAPEX fijos en operaciones SX, refinería, electroobtención y piscinas decantadoras — con despliegue en 48 horas, cero impacto en personal, y monitoreo riguroso en laboratorio propio.",
         "date": "Abril 2026",
-        "readTime": "6 min",
+        "readTime": "5 min",
         "sortDate": "2026-04-30"
       }
     ],
     "articles": {
       "perdidas-solvente-sx": {
         "subtitle": "La extracción por solventes (SX) es el corazón de la hidrometalurgia del cobre. Pero cada litro de orgánico perdido es dinero que se escapa de tu operación.",
-        "author": "Equipo Técnico TSF",
+        "author": "Equipo Técnico Tecionic",
         "tags": [
           "SX-EW",
           "Recuperación Orgánico",
@@ -4792,7 +4792,7 @@
       },
       "litio-triangulo-agua": {
         "subtitle": "Argentina podría convertirse en el mayor productor mundial de litio en la próxima década. Pero para lograrlo, la industria debe resolver un problema crítico: el agua.",
-        "author": "Equipo Técnico TSF",
+        "author": "Equipo Técnico Tecionic",
         "tags": [
           "Litio",
           "Gestión de Agua",
@@ -4961,7 +4961,7 @@
       },
       "politica-minera-2050": {
         "subtitle": "La nueva regulación chilena exige que la minería no supere el 10% de uso de agua continental para 2025 y 5% para 2040. Las operaciones deben alcanzar 85-90% de recirculación de agua.",
-        "author": "Equipo Técnico TSF",
+        "author": "Equipo Técnico Tecionic",
         "tags": [
           "Regulación",
           "Agua",
@@ -5044,7 +5044,7 @@
       },
       "boom-cobre-chile-peru": {
         "subtitle": "Chile proyecta 5.8Mt de cobre para 2025 (+5.8%), con Escondida subiendo 22% y Codelco apuntando a 1.4Mt. La capacidad de filtración será el cuello de botella durante mantenciones.",
-        "author": "Equipo Técnico TSF",
+        "author": "Equipo Técnico Tecionic",
         "tags": [
           "Cobre",
           "Chile",
@@ -5134,8 +5134,8 @@
         "subtitle": "Cómo la deshidratación móvil reemplaza los proyectos CAPEX fijos en operaciones SX, refinería, electroobtención y piscinas decantadoras — con despliegue en 48 horas, cero impacto en personal, y monitoreo riguroso en laboratorio propio.",
         "category": "Innovación",
         "date": "Abril 2026",
-        "readTime": "6 min",
-        "author": "Equipo Técnico TSF",
+        "readTime": "5 min",
+        "author": "Equipo Técnico Tecionic",
         "tags": [
           "Deshidratación móvil",
           "OPEX vs CAPEX",
